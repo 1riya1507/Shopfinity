@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopfinity</title>
+
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <!-- Navbar -->
+      <div class="navbar">
+        <!-- Logo -->
+        <div class="nav-logo border">
+          <img src="logo.png" alt="Shopfinity Logo" class="logo" />
+        </div>
+
+        <!-- Delivery Address -->
+        <div class="nav-address border">
+          <div class="add-icon">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <div class="address-text">
+            <p class="add-first">Delivering to</p>
+            <p class="add-second">Bihar, India</p>
+          </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar">
+          <input type="text" placeholder="Search Shopfinity.in" />
+          <button class="search-btn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+          </button>
+        </div>
+
+        <!-- Language Selector -->
+        <div class="language border" id="language-wrapper">
+  <div class="language-select-wrapper">
+    <img src="india-flag.png" alt="Flag" class="flag-icon" />
+    <span id="selected-lang">EN</span>
+    <span class="arrow">▼</span>
+  </div>
+
+  <div class="language-options" id="language-options">
+    <div class="language-option" data-code="EN">
+      <span>English - EN</span>
+    </div>
+    <div class="language-option" data-code="HI">
+      <span>हिन्दी - HI</span>
+    </div>
+    <div class="language-option" data-code="BN">  
+      <span>বাংলা - BN</span>
+    </div>
+    <div class="language-option" data-code="TE">
+      <span>తెలుగు - TE</span>
+    </div>
+    <div class="language-option" data-code="MR">
+      <span>मराठी - MR</span>
+    </div>
+    <div class="language-option" data-code="TA">
+      <span>தமிழ் - TA</span>
+    </div>
+    <div class="language-option" data-code="GU">
+      <span>ગુજરાતી - GU</span>
+    </div>
+    <div class="language-option" data-code="PA">
+      <span>ਪੰਜਾਬੀ - PA</span>
+    </div>
+    <div class="language-option" data-code="UR">
+      <span>اُردُو - UR</span>
+    </div>
+  </div>
+</div>
+
+  
+
+
+        <!-- Sign In -->
+        <div class="nav-signin border">
+          <div class="signin-text">
+            <p><span>Hello, sign in</span></p>
+            <p class="nav-second">Account & Lists</p>
+          </div>
+          <span class="arrow">&#9662;</span>
+        </div>
+
+        <!-- Wishlist & Cart -->
+       <div class="nav-icons">
+  <div class="nav-wishlist border">
+    <i class="fa-solid fa-heart"></i>
+    <span>Wishlist</span>
+  </div>
+  <div class="nav-cart border">
+    <i class="fa-solid fa-cart-shopping"></i>
+    <span>Cart</span>
+  </div>
+</div>
+        </div>
+      </div>
+    </header>
+
+   <div id="main-body">
+    <div class="heading_categories flex">
+  <ul class="heading_category_list flex">
+    <li class="heading_category_items">
+      <img src="top-offer.png" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">Top Offers</p>
+    </li>
+    <li class="heading_category_items">
+      <img src="mobile-&-tabs.jpg" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">Mobiles & Tablets</p>
+    </li>
+    <li class="heading_category_items">
+      <img src="fashion.jpg" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">Fashion</p>
+    </li>
+    <li class="heading_category_items">
+      <img src="electronics.jpg" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">
+        Electronics 
+      </p>
+    </li>
+    <li class="heading_category_items">
+      <img src="beauty.jpg" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">
+        Beauty & Personal Care 
+      </p>
+    </li>
+    <li class="heading_category_items">
+      <img src="appliances.png" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">
+        Appliances 
+      </p>
+    </li>
+    <li class="heading_category_items">
+      <img src="furniture.jpg" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">Furniture</p>
+    </li>
+    <li class="heading_category_items">
+      <img src="grooming.jpg" alt="loading image" class="cat_image" />
+      <p class="heading_item_name">
+        Grooming Essentials 
+      </p>
+    </li>
+  </ul>
+</div>
+<div class="banner-section">
+  <img src="Step into endless shopping..png" alt="Shopfinity Banner">
+</div>
+<div class="product-section">
+  <h2>Home</h2>
+  <div class="product-row">
+    <div class="product-card">
+      <img src="water dispenser.png" alt="Water dispenser" />
+      <p>Water Dispensers</p>
+      <strong>From ₹249</strong>
+    </div>
+    <div class="product-card">
+      <img src="Dinner sets.png" alt="Dinner Sets" />
+      <p>Dinner Sets</p>
+      <strong>From ₹699</strong>
+    </div>
+    <div class="product-card">
+      <img src="Chopper.png" alt="Choppers" />
+      <p>Choppers</p>
+      <strong>From ₹89</strong>
+    </div>
+    <div class="product-card">
+      <img src="Flask.png" alt="Flasks" />
+      <p>Flasks</p>
+      <strong>From ₹499</strong>
+    </div>
+    <div class="product-card">
+      <img src="Mop sets.png" alt="Mop Sets" />
+      <p>Mop Sets</p>
+      <strong>From ₹299</strong>
+    </div>
+    <div class="product-card">
+      <img src="Shower Heads.png" alt="Shower Heads" />
+      <p>Shower Heads</p>
+      <strong>From ₹99</strong>
+    </div>
+    <div class="product-card">
+      <img src="water bottles.png" alt="Water Bottles" />
+      <p>Water Bottles</p>
+      <strong>From ₹119</strong>
+    </div>
+    <div class="product-card">
+      <img src="coffee mugs.png" alt="Coffee Mugs" />
+      <p>Coffee Mugs</p>
+      <strong>From ₹49</strong>
+    </div>
+  </div>
+</div>
+<div class="product-section">
+  <h2>Furnitures</h2>
+  <div class="product-row">
+    <div class="product-card">
+      <img src="bean bag.png" alt="Bean Bag" />
+      <p>Bean Bags</p>
+      <strong>From ₹999</strong>
+    </div>
+    <div class="product-card">
+      <img src="Sofas.png" alt="Sofas" />
+      <p>Sofas</p>
+      <strong>From ₹6999</strong>
+    </div>
+    <div class="product-card">
+      <img src="office chairs.png" alt="Office Chairs" />
+      <p>Office Chairs</p>
+      <strong>From ₹1499</strong>
+    </div>
+    <div class="product-card">
+      <img src="office tables.png" alt="Office Tables" />
+      <p>Office Tables</p>
+      <strong>From ₹3499</strong>
+    </div>
+    <div class="product-card">
+      <img src="tv units.png" alt="TV Units" />
+      <p>TV Units</p>
+      <strong>From ₹2999</strong>
+    </div>
+    <div class="product-card">
+      <img src="portable laptop tables.png" alt="Portable Laptop Tables" />
+      <p>Portable Laptop Tables</p>
+      <strong>From ₹599</strong>
+    </div>
+    <div class="product-card">
+      <img src="beds.png" alt="Beds" />
+      <p>Beds</p>
+      <strong>From ₹6999</strong>
+    </div>
+    <div class="product-card">
+      <img src="wardrobe.png" alt="Wardrobe" />
+      <p>Wardrobes</p>
+      <strong>From ₹4999</strong>
+    </div>
+  </div>
+</div>
+<section class="offer-grid">
+  <div class="offer-card">
+    <h3>Under ₹299 | Great bargain fair</h3>
+    <div class="offer-items">
+      <div class="offer-item">
+        <img src="Home.png" alt="Home Essentials">
+        <p>Under ₹199 | Home essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="Kitchen.png" alt="Kitchen Essentials">
+        <p>Under ₹299 | Kitchen essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="Beauty products.png" alt="Beauty Products">
+        <p>Under ₹225 | Beauty products</p>
+      </div>
+      <div class="offer-item">
+        <img src="decor.png" alt="Decor">
+        <p>Explore more products</p>
+      </div>
+    </div>
+    <a href="#">See all offers</a>
+  </div>
+
+  <div class="offer-card">
+    <h3>Minimum 50% off | Shopfinity Brands & more</h3>
+    <div class="offer-items">
+      <div class="offer-item">
+        <img src="cookware (2).png" alt="Cookware">
+        <p>Cookware & dining</p>
+      </div>
+      <div class="offer-item">
+        <img src="essential.png" alt="Storage">
+        <p>Home essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="daily.png" alt="Daily">
+        <p>Daily essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="clothing.png" alt="Clothing">
+        <p>Premium styles</p>
+      </div>
+    </div>
+    <a href="#">See all deals</a>
+  </div>
+
+  <div class="offer-card">
+    <h3>Up to 70% off | Top categories from Small Businesses</h3>
+    <div class="offer-items">
+      <div class="offer-item">
+        <img src="cookware (2).png" alt="Cookware">
+        <p>Cookware & dining</p>
+      </div>
+      <div class="offer-item">
+        <img src="essential.png" alt="Storage">
+        <p>Home essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="daily.png" alt="Daily">
+        <p>Daily essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="clothing.png" alt="Clothing">
+        <p>Premium styles</p>
+      </div>
+    </div>
+    <a href="#">See all deals</a>
+  </div>
+
+  <div class="offer-card">
+    <h3>Up to 80% off | Sports, outdoor & more</h3>
+    <div class="offer-items">
+      <div class="offer-item">
+        <img src="cookware (2).png" alt="Cookware">
+        <p>Cookware & dining</p>
+      </div>
+      <div class="offer-item">
+        <img src="essential.png" alt="Storage">
+        <p>Home essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="daily.png" alt="Daily">
+        <p>Daily essentials</p>
+      </div>
+      <div class="offer-item">
+        <img src="clothing.png" alt="Clothing">
+        <p>Premium styles</p>
+      </div>
+    </div>
+    <a href="#">See all deals</a>
+  </div>
+
+</section>
+<section class="shop-by-category">
+  <h2 class="shop-heading">SHOP BY CATEGO₹Y</h2>
+  <div class="category-grid">
+    <div class="category-card">
+      <img src="ethnic.png" alt="Ethnic Wear" />
+      <p class="category-title">Ethnic Wear</p>
+      <p class="category-offer">50–80% OFF</p>
+      <p class="category-cta">Shop Now</p>
+    </div>
+
+    <div class="category-card">
+      <img src="casual.png" alt="Casual Wear" />
+      <p class="category-title">Casual Wear</p>
+      <p class="category-offer">40–80% OFF</p>
+      <p class="category-cta">Shop Now</p>
+    </div>
+
+    <div class="category-card">
+      <img src="men.png" alt="Men's Activewear" />
+      <p class="category-title">Men's Activewear</p>
+      <p class="category-offer">30–70% OFF</p>
+      <p class="category-cta">Shop Now</p>
+    </div>
+
+    <div class="category-card">
+      <img src="women.png" alt="Women's Activewear" />
+      <p class="category-title">Women's Activewear</p>
+      <p class="category-offer">30–70% OFF</p>
+      <p class="category-cta">Shop Now</p>
+    </div>
+
+    <div class="category-card">
+      <img src="western.png" alt="Western Wear" />
+      <p class="category-title">Western Wear</p>
+      <p class="category-offer">40–80% OFF</p>
+      <p class="category-cta">Shop Now</p>
+    </div>
+
+    <div class="category-card">
+      <img src="sports.png" alt="Sportswear" />
+      <p class="category-title">Sportswear</p>
+      <p class="category-offer">30–80% OFF</p>
+      <p class="category-cta">Shop Now</p>
+    </div>
+  </div>
+</section>
+
+<div id="back-to-top" onclick="scrollToTop()">
+  ↑ Back to Top
+</div>
+
+<footer class="shopfinity-footer">
+  <div class="footer-top">
+    <div class="footer-column">
+      <h4>Get to Know Us</h4>
+      <ul>
+        <li><a href="#">About Shopfinity</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press Releases</a></li>
+        <li><a href="#">Shopfinity Cares</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Connect with Us</h4>
+      <ul>
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Twitter</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">LinkedIn</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Make Money with Us</h4>
+      <ul>
+        <li><a href="#">Sell on Shopfinity</a></li>
+        <li><a href="#">Affiliate Program</a></li>
+        <li><a href="#">Advertise Your Products</a></li>
+        <li><a href="#">Become a Delivery Partner</a></li>
+      </ul>
+    </div>
+    <div class="footer-column">
+      <h4>Let Us Help You</h4>
+      <ul>
+        <li><a href="#">Your Account</a></li>
+        <li><a href="#">Shipping Info</a></li>
+        <li><a href="#">Returns Centre</a></li>
+        <li><a href="#">Help</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Shopfinity. All rights reserved.</p>
+    <p class="footer-tagline">Where Shopping Never Ends.</p>
+  </div>
+</footer>
+
+
+
+   </div>
+
+
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
